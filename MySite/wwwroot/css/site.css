@@ -1,0 +1,28 @@
+body {
+    background-color: #f4f4f4;
+    color: #333;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+h1, h2, h3, h4, h5 {
+    color: #228B22
+   
+}
+
+.navbar-custom {
+    background-color: #228B22;
+    color: white;
+}
+
+    .navbar-custom a {
+        color: white;
+    }
+.nav-link.active, .nav-pills .show > .nav-link {
+    color: black; 
+    background-color: lightgray; 
+    border-color: #1861ac;
+}
+
+.color {
+    color: #228B22
+}
